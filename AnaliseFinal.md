@@ -239,6 +239,13 @@ Entre o planejamento e a execução do que foi inicialmente proposto, tivemos al
 
 No caso do POST em `/tickets` a operação até era feita, mas não atingia os thresholds esperados.
 
+### Gráficos de Criticidade de bugs
+
+<div style="display: flex; gap: 40px;">
+  <img src="./assets/prioridadesbugsmovies.png" width="45%" alt="Imagem 1">
+  <img src="./assets/prioridadesbugstickets.png" width="45%" alt="Imagem 2">
+</div>
+
 ### 🔍 Análise de problemas na API
 
 A api apresenta problemas que podem ser considerados críticos para segurança e funcionamento adequado da rotina do negócio. Listando as mais críticas:
