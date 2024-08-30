@@ -6,11 +6,12 @@
   },
   "rules": {
     "exclude": [
-      "VisaoGeral.md"
+      "teste.md"
     ],
     "order": [
       "Home.md",
-      null
+      "VisaoGeral.md",
+      "bugReports.md"
     ]
   },
   "separator": "z",
