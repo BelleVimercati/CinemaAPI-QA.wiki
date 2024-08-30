@@ -1,49 +1,40 @@
-# Bem-vindo à Wiki do Projeto CinemaAPI-QA 
+# Bem-vindo à Wiki do Projeto CinemaAPI-QA
 
 ## Visão Geral 🔎
 
 Este repositório de QA foi criado para garantir a qualidade e a confiabilidade da API Cinema, abrangendo uma ampla gama de testes, incluindo testes funcionais e de performance. Aqui, você encontrará toda a documentação necessária para entender, configurar e contribuir com o projeto.
 
-## Sumário
+## Documentação produzida durante a análise
 
 1. **[Visão Geral do Projeto](./VisaoGeral.md)**  
    Entenda o propósito e o escopo deste projeto de QA.
 
-2. **[Arquitetura dos Testes](#)**  
-   Explore a estrutura e os componentes que compõem nossa suíte de testes.
+2. **[User Storie Movies](./docs/userStories/userStorieMovie.md)**  
+   Confira quais foram as métricas e funções que foi definido para a rota
 
-3. **[Estratégia de Testes](#)**  
-   Saiba mais sobre a estratégia adotada para testar a API, incluindo critérios de aceitação e cobertura de testes.
+3. **[User Storie Tickets](./docs/userStories/userStorieTikets.md)**  
+   Confira quais foram as métricas e funções que foi definido para a rota
 
-4. **[Guia de Configuração](#)**  
-   Passo a passo para configurar o ambiente de testes.
+4. **[Planejamento de testes Funcionais da rota movies](./docs/funcionalTests/cases/funcionalTests001.md)**  
+   Explore o planejamento de testes funcionais feito para a rota movies da API
 
-5. **[Execução de Testes](#)**  
+5. **[Planejamento de testes Funcionais da rota tickets](./docs/funcionalTests/cases/funcionalTests002.md)**  
+   Explore o planejamento de testes funcionais feito para a rota tickets da API
+
+6. **[Planejamento de testes de performance da rota movies](./docs/performanceTests/cases/performanceTests001.md)**  
+   Confira os testes de performance selecionados, bem como métricas e thresholds
+
+7. **[Planejamento de testes de performance da rota tickets](./docs/performanceTests/cases/performanceTests002.md)**  
+   Confira os testes de performance selecionados, bem como métricas e thresholds
+
+8. **[Execução de Testes](#)**  
    Instruções detalhadas sobre como rodar os testes e interpretar os resultados.
 
-6. **[Análise de Resultados](#)**  
-   Guia para entender os relatórios de testes e como usar os insights para melhorar o código.
+9.  **[Bugs Report](#)**  
+    Todos os bugs encontrados durante a bateria de testes.
 
-7. **[Relatórios de Bugs](#)**  
-   Como relatar problemas encontrados durante os testes, com templates e exemplos.
-
-8. **[Histórico de Testes e Cobertura](#)**  
-   Acompanhamento do progresso dos testes e análise da cobertura.
-
-9. **[Contribuindo para o Projeto](#)**  
-   Como participar e contribuir para o desenvolvimento contínuo do projeto de QA.
-
-10. **[Automação e Integração Contínua](#)**  
-    Como os testes estão integrados ao pipeline de CI/CD e as vantagens da automação.
-
-11. **[Casos de Uso e Cenários Reais](#)**  
-    Exemplos práticos dos cenários de testes abordados.
-
-12. **[FAQs e Solução de Problemas](#)**  
-    Respostas às perguntas mais frequentes e soluções para problemas comuns.
-
-13. **[Referências e Leitura Adicional](#)**  
-    Recursos úteis para aprofundar seu conhecimento em QA e nas ferramentas utilizadas.
+10. **[Análise Final sobre a API](#)**  
+    Não deixe de conferir a análise final feita pelo QA sobre suas considerações da API
 
 ## Comece Aqui 👇
 
