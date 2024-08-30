@@ -20,13 +20,13 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/smokePost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/smokePost.jpg" width="900px">
 
 ## Smoke test - GET
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/smokeGet.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/smokeGet.jpg" width="900px">
 
 ## Teste de Carga - POST
 
@@ -37,7 +37,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/loadPost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/loadPost.jpg" width="900px">
 
 ## Teste de Carga - GET
 
@@ -48,7 +48,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/loadGet.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/loadGet.jpg" width="900px">
 
 ## Teste de Estresse - POST
 
@@ -59,7 +59,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/stressPost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/stressPost.jpg" width="900px">
 
 ## Teste de Estresse - GET
 
@@ -70,7 +70,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/stressGet.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/stressGet.jpg" width="900px">
 
 ## Teste de Escalabilidade - POST
 
@@ -81,7 +81,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/scalabilityPost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/scalabilityPost.jpg" width="900px">
 
 ## Teste de Escalabilidade - GET
 
@@ -92,7 +92,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/scalabilityGet.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/scalabilityGet.jpg" width="900px">
 
 ## Teste de Pico - POST
 
@@ -103,7 +103,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/spikePost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/spikePost.jpg" width="900px">
 
 ## Teste de Pico - GET
 
@@ -114,7 +114,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultado
 
-<img src="../../../performanceTests/results/tickets/spikeGet.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/spikeGet.jpg" width="900px">
 
 ## Teste de Concorrência - POST
 
@@ -125,7 +125,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultados
 
-<img src="../../../performanceTests/results/tickets/competitionPost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/competitionPost.jpg" width="900px">
 
 ## Teste de Concorrência - GET
 
@@ -136,4 +136,4 @@ A rota que tem seus resultados agrupados aqui é a rota `/tickets`. O intuito fo
 
 ### Resultados
 
-<img src="../../../performanceTests/results/tickets/competitionPost.jpg" width="900px">
+<img src="../../performanceTests/results/tickets/competitionPost.jpg" width="900px">

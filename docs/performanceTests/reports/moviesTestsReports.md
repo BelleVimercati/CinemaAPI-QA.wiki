@@ -26,7 +26,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/smokeGet.jpg" width="900px">
+<img src="../../performanceTests/results/movies/smokeGet.jpg" width="900px">
 
 ## Teste de Carga - POST
 
@@ -37,7 +37,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/loadPost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/loadPost.jpg" width="900px">
 
 ## Teste de Carga - GET
 
@@ -48,7 +48,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/loadGet.jpg" width="900px">
+<img src="../../performanceTests/results/movies/loadGet.jpg" width="900px">
 
 ## Teste de Estresse - POST
 
@@ -59,7 +59,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/stressPost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/stressPost.jpg" width="900px">
 
 ## Teste de Estresse - GET
 
@@ -70,7 +70,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/stressGet.jpg" width="900px">
+<img src="../../performanceTests/results/movies/stressGet.jpg" width="900px">
 
 ## Teste de Escalabilidade - POST
 
@@ -81,7 +81,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/scalabilityPost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/scalabilityPost.jpg" width="900px">
 
 ## Teste de Escalabilidade - GET
 
@@ -92,7 +92,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/scalabilityGet.jpg" width="900px">
+<img src="../../performanceTests/results/movies/scalabilityGet.jpg" width="900px">
 
 ## Teste de Pico - POST
 
@@ -103,7 +103,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/spikePost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/spikePost.jpg" width="900px">
 
 ## Teste de Pico - GET
 
@@ -114,7 +114,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultado
 
-<img src="../../../performanceTests/results/movies/spikeGet.jpg" width="900px">
+<img src="../../performanceTests/results/movies/spikeGet.jpg" width="900px">
 
 ## Teste de Concorrência - POST
 
@@ -125,7 +125,7 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultados
 
-<img src="../../../performanceTests/results/movies/competitionPost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/competitionPost.jpg" width="900px">
 
 ## Teste de Concorrência - GET
 
@@ -136,4 +136,4 @@ A rota que tem seus resultados agrupados aqui é a rota `/movies`. O intuito foi
 
 ### Resultados
 
-<img src="../../../performanceTests/results/movies/competitionPost.jpg" width="900px">
+<img src="../../performanceTests/results/movies/competitionPost.jpg" width="900px">

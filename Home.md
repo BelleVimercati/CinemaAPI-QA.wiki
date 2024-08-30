@@ -29,7 +29,7 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
    - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/moviesTestsReports)
    - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/ticketsTestsReports)
 
-6. **[Bugs Report](#)**  
+6. **[Bugs Report](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/bugReports)**  
    Todos os bugs encontrados durante a bateria de testes.
 
 7. **[Análise Final sobre a API](#)**  
