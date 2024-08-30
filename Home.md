@@ -6,28 +6,28 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
 
 ## Documentação produzida durante a análise
 
-1. **[Visão Geral do Projeto](./VisaoGeral.md)**  
+1. **[Visão Geral do Projeto](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/VisaoGeral)**  
    Entenda o propósito e o escopo deste projeto de QA.
 
 2. **User Stories**
 
-   - [Rota Movies]()
-   - [Rota Tickets]()
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/userStorieMovie)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/userStorieTikets)
 
 3. **Planejamento de testes Funcionais**
 
-   - [Rota Movies]()
-   - [Rota Tickets]()
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/funcionalTests001)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/funcionalTests002)
 
 4. **Planejamento de testes de performance**
 
-   - [Rota Movies]()
-   - [Rota Tickets]()
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/performanceTests001)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/performanceTests002)
 
 5. **Resultado dos testes funcionais**
 
-   - [Rota Movies]()
-   - [Rota Tickets]()
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/moviesTestsReports)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/ticketsTestsReports)
 
 6. **[Bugs Report](#)**  
    Todos os bugs encontrados durante a bateria de testes.
