@@ -38,9 +38,3 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
 ## Comece Aqui 👇
 
 Se você é novo no projeto, recomendamos começar pela [Visão Geral do Projeto](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/VisaoGeral), onde você pode entender o contexto e os objetivos do trabalho de QA. Se já estiver familiarizado, navegue pelo Sumário para encontrar o que precisa.
-
-## Agradecimentos 🤝
-
-Agradeço demais a todos os meus colegas aqui na Compass, aos que como eu estiveram fazendo o estágio e também para aqueles que são do estúdio e a todo momento estiveram na disposição de ajudar. Os que estiveram no Discord não apenas ajudando, mas tornando esta jornada mais leve!
-
-- 🏆 **Super agradecimento especial** ao meu amigo Enzo Rossi, trabalhar com você é um prazer imenso!
