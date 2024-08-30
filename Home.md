@@ -37,7 +37,7 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
 
 ## Comece Aqui 👇
 
-Se você é novo no projeto, recomendamos começar pela [Visão Geral do Projeto](./VisaoGeral.md), onde você pode entender o contexto e os objetivos do trabalho de QA. Se já estiver familiarizado, navegue pelo Sumário para encontrar o que precisa.
+Se você é novo no projeto, recomendamos começar pela [Visão Geral do Projeto](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/VisaoGeral), onde você pode entender o contexto e os objetivos do trabalho de QA. Se já estiver familiarizado, navegue pelo Sumário para encontrar o que precisa.
 
 ## Agradecimentos 🤝
 
