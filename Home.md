@@ -9,32 +9,31 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
 1. **[Visão Geral do Projeto](./VisaoGeral.md)**  
    Entenda o propósito e o escopo deste projeto de QA.
 
-2. **[User Storie Movies](./docs/userStories/userStorieMovie.md)**  
-   Confira quais foram as métricas e funções que foi definido para a rota
+2. **User Stories**
 
-3. **[User Storie Tickets](./docs/userStories/userStorieTikets.md)**  
-   Confira quais foram as métricas e funções que foi definido para a rota
+   - [Rota Movies]()
+   - [Rota Tickets]()
 
-4. **[Planejamento de testes Funcionais da rota movies](./docs/funcionalTests/cases/funcionalTests001.md)**  
-   Explore o planejamento de testes funcionais feito para a rota movies da API
+3. **Planejamento de testes Funcionais**
 
-5. **[Planejamento de testes Funcionais da rota tickets](./docs/funcionalTests/cases/funcionalTests002.md)**  
-   Explore o planejamento de testes funcionais feito para a rota tickets da API
+   - [Rota Movies]()
+   - [Rota Tickets]()
 
-6. **[Planejamento de testes de performance da rota movies](./docs/performanceTests/cases/performanceTests001.md)**  
-   Confira os testes de performance selecionados, bem como métricas e thresholds
+4. **Planejamento de testes de performance**
 
-7. **[Planejamento de testes de performance da rota tickets](./docs/performanceTests/cases/performanceTests002.md)**  
-   Confira os testes de performance selecionados, bem como métricas e thresholds
+   - [Rota Movies]()
+   - [Rota Tickets]()
 
-8. **[Execução de Testes](#)**  
-   Instruções detalhadas sobre como rodar os testes e interpretar os resultados.
+5. **Resultado dos testes funcionais**
 
-9.  **[Bugs Report](#)**  
-    Todos os bugs encontrados durante a bateria de testes.
+   - [Rota Movies]()
+   - [Rota Tickets]()
 
-10. **[Análise Final sobre a API](#)**  
-    Não deixe de conferir a análise final feita pelo QA sobre suas considerações da API
+6. **[Bugs Report](#)**  
+   Todos os bugs encontrados durante a bateria de testes.
+
+7. **[Análise Final sobre a API](#)**  
+   Não deixe de conferir a análise final feita pelo QA sobre suas considerações da API
 
 ## Comece Aqui 👇
 

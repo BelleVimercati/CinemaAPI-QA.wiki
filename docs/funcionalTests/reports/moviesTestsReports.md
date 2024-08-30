@@ -32,7 +32,7 @@ Cadastrar um filme fornecendo todos os dados necessários e válidos.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT01.jpg" width="900px">
+<img src="../results/movies/CT01.jpg" width="900px">
 
 ---
 
@@ -48,7 +48,7 @@ Tentar cadastrar dois filmes com o mesmo nome.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT02.jpg" width="900px">
+<img src="../results/movies/CT02.jpg" width="900px">
 
 ---
 
@@ -64,7 +64,7 @@ Tentar cadastrar um filme sem fornecer todos os dados necessários.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT03.jpg" width="900px">
+<img src="../results/movies/CT03.jpg" width="900px">
 
 ---
 
@@ -80,7 +80,7 @@ Tentar cadastrar um filme sem fornecer todos os dados necessários.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT03.jpg" width="900px">
+<img src="../results/movies/CT03.jpg" width="900px">
 
 ---
 
@@ -98,7 +98,7 @@ Listar todos os filmes que foram cadastrados no sistema.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT06.jpg" width="900px">
+<img src="../results/movies/CT06.jpg" width="900px">
 
 ---
 
@@ -116,7 +116,7 @@ Buscar um filme no sistema utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT07.jpg" width="900px">
+<img src="../results/movies/CT07.jpg" width="900px">
 
 ---
 
@@ -132,7 +132,7 @@ Tentar buscar um filme utilizando um id que não existe.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT08.jpg" width="900px">
+<img src="../results/movies/CT08.jpg" width="900px">
 
 ---
 
@@ -150,7 +150,7 @@ Excluir um filme do sistema utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT10.jpg" width="900px">
+<img src="../results/movies/CT10.jpg" width="900px">
 
 ---
 
@@ -168,7 +168,7 @@ Editar uma informação de um filme utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT14.jpg" width="900px">
+<img src="../results/movies/CT14.jpg" width="900px">
 
 ---
 
@@ -184,7 +184,7 @@ Tentar editar uma informação de um filme utilizando um id que não existe.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT15.jpg" width="900px">
+<img src="../results/movies/CT15.jpg" width="900px">
 
 ---
 
@@ -200,7 +200,7 @@ Tentar editar o nome de um filme para um nome que já existe no sistema.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT17.jpg" width="900px">
+<img src="../results/movies/CT17.jpg" width="900px">
 
 ---
 
@@ -216,4 +216,4 @@ Tentar editar um filme removendo um item obrigatório e deixando-o vazio.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/movies/CT18.jpg" width="900px">
+<img src="../results/movies/CT18.jpg" width="900px">

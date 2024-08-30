@@ -34,7 +34,7 @@ Cadastrar um ingresso fornecendo todos os dados necessários e válidos.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT01.jpg" width="900px">
+<img src="../results/tickets/CT01.jpg" width="900px">
 
 ---
 
@@ -50,7 +50,7 @@ Tentar cadastrar um ingresso com o número do assento fora do intervalo permitid
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT02.jpg" width="900px">
+<img src="../results/tickets/CT02.jpg" width="900px">
 
 ---
 
@@ -66,7 +66,7 @@ Tentar cadastrar um ingresso com o preço fora do intervalo permitido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT03.jpg" width="900px">
+<img src="../results/tickets/CT03.jpg" width="900px">
 
 ---
 
@@ -82,7 +82,7 @@ Tentar cadastrar dois ingressos para o mesmo assento.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT04.jpg" width="900px">
+<img src="../results/tickets/CT04.jpg" width="900px">
 
 ---
 
@@ -98,7 +98,7 @@ Tentar cadastrar um ingresso sem fornecer todos os dados necessários.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT05.jpg" width="900px">
+<img src="../results/tickets/CT05.jpg" width="900px">
 
 ---
 
@@ -114,7 +114,7 @@ Tentar cadastrar um ingresso fornecendo dados inválidos.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT06.jpg" width="900px">
+<img src="../results/tickets/CT06.jpg" width="900px">
 
 ---
 
@@ -130,7 +130,7 @@ Tentar cadastrar um ingresso com um filme que não existe no sistema.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT07.jpg" width="900px">
+<img src="../results/tickets/CT07.jpg" width="900px">
 
 ---
 
@@ -148,7 +148,7 @@ Listar todos os ingressos que foram cadastrados no sistema.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT08.jpg" width="900px">
+<img src="../results/tickets/CT08.jpg" width="900px">
 
 ---
 
@@ -166,7 +166,7 @@ Buscar um ingresso no sistema utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT09.jpg" width="900px">
+<img src="../results/tickets/CT09.jpg" width="900px">
 
 ---
 
@@ -184,7 +184,7 @@ Excluir um ingresso do sistema utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT13.jpg" width="900px">
+<img src="../results/tickets/CT13.jpg" width="900px">
 
 ---
 
@@ -202,7 +202,7 @@ Editar uma informação de um ingresso utilizando um id válido.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT15.jpg" width="900px">
+<img src="../results/tickets/CT15.jpg" width="900px">
 
 ---
 
@@ -218,7 +218,7 @@ Tentar editar um ingresso removendo um item obrigatório e deixando-o vazio.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT19.jpg" width="900px">
+<img src="../results/tickets/CT19.jpg" width="900px">
 
 ---
 
@@ -234,6 +234,6 @@ Tentar editar uma informação de um ingresso utilizando um id que não existe.
 
 ### Resultado
 
-<img src="../../../functionalTests/results/tickets/CT20.jpg" width="900px">
+<img src="../results/tickets/CT20.jpg" width="900px">
 
 ---
