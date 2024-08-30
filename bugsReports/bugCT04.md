@@ -1,4 +1,4 @@
-# Bug Report - CT01
+# Bug Report - CT04
 
 ### Título: Cadastro de filme com dados inválidos
 
