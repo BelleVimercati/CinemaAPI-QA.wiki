@@ -33,7 +33,7 @@ Esses bugs estão relacionados à experiência do usuário e melhorias de consis
 Esses bugs são relacionados a problemas funcionais ou de implementação na API:
 
 1. **[API permite a compra de mais de um ingresso por assento]()**
-2. **[API permite criação sem ID do usuário]()**
+2. **[API permite criação sem ID do usuário]()** 
 3. **[API permite criação de showtime com formato inválido]()**
 4. **[API permite criação de Id inválido]()**
 5. **[Requisições com inválido quebram a API]()**
