@@ -26,13 +26,18 @@ Este repositório de QA foi criado para garantir a qualidade e a confiabilidade 
 
 5. **Resultado dos testes funcionais**
 
-   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/moviesTestsReports)
-   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/ticketsTestsReports)
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/blob/main/docs/funcionalTests/reports/moviesTestsReports.md)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/blob/main/docs/funcionalTests/reports/ticketsTestsReports.md)
+   - 
+6. **Resultado dos testes de performance**
 
-6. **[Bugs Report](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/bugReports)**  
+   - [Rota Movies](https://github.com/BelleVimercati/CinemaAPI-QA/blob/main/docs/performanceTests/reports/moviesTestsReports.md)
+   - [Rota Tickets](https://github.com/BelleVimercati/CinemaAPI-QA/blob/main/docs/performanceTests/reports/ticketsTestsReports.md)
+
+7. **[Bugs Report](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/bugReports)**  
    Todos os bugs encontrados durante a bateria de testes.
 
-7. **[Análise Final sobre a API](#)**  
+8. **[Análise Final sobre a API](https://github.com/BelleVimercati/CinemaAPI-QA/wiki/AnaliseFinal)**  
    Não deixe de conferir a análise final feita pelo QA sobre suas considerações da API
 
 ## Comece Aqui 👇
