@@ -38,8 +38,8 @@ Entre o planejamento e a execução do que foi inicialmente proposto, tivemos al
 
 1. Para o endpoint `/movies`
    Tivemos uma cobertura de testes Funcionais de aproximadamente 83,33%.
-   - 6 testes que falharam
-   - 8 testes que passaram
+   - 11 testes que falharam
+   - 3 testes que passaram
    - 4 testes aguardam implementação (por falta de tempo do tester)
 2. Para o endpoint `/tickets`
    Tivemos uma cobertura de testes Funcionais de aproximadamente 61,1%.
@@ -255,7 +255,7 @@ A api apresenta problemas que podem ser considerados críticos para segurança e
 - Retorno do ID de filmes não implementado
 - CRUD de usuário não implementado
 
-### Recomendações
+### 👋 Recomendações
 
 Estas são algumas recomendações pessoais do tester para a resolução dos erros criticos:
 
